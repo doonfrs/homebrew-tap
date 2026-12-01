@@ -1,6 +1,6 @@
 cask "all-in-one-messenger-hub" do
-  version "1.1.66"
-  sha256 "39d39dac45de84540d34d9c59a334ef8e29953ec64af3ffce394d3bbe0fef23a"
+  version "1.1.68"
+  sha256 "ee3808257f19c1a47d4db5e3dd5b58648bc6efd1fdb3ed805ec7ef6642f61271"
 
   url "https://github.com/doonfrs/all-in-one-messenger-hub-releases/releases/download/v#{version}/AllInOneMessengerHub.dmg",
       verified: "github.com/doonfrs/all-in-one-messenger-hub-releases/"
